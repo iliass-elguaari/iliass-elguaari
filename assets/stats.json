@@ -1,21 +1,22 @@
 {
   "github": {
     "best_streak": 10,
-    "commits": 151,
-    "contributions": 210,
+    "commits": 201,
+    "contributions": 263,
     "languages": {
-      "CSS": 112783,
-      "HTML": 142804,
-      "Java": 74203,
-      "JavaScript": 93488,
+      "CSS": 113093,
+      "HTML": 143182,
+      "Java": 99161,
+      "JavaScript": 94751,
       "Kotlin": 78894,
-      "Python": 45007,
-      "Shell": 201
+      "Python": 52449,
+      "Shell": 1320,
+      "VHDL": 5961
     },
     "prs": 23,
-    "repos": 7,
+    "repos": 10,
     "stars": 0,
-    "streak": 10
+    "streak": 1
   },
   "leetcode": {
     "easy": 2,
@@ -24,5 +25,5 @@
     "ranking": null,
     "solved": 2
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
