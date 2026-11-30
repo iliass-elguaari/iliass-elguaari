@@ -20,7 +20,7 @@
 - 🚀 **GN&C software at [uORover](https://uorover.org)**, the uOttawa Mars Rover team: ROS 2, Python and a live mission-control dashboard
 - 📊 Incoming **Software Engineer at Statistics Canada** (Jan 2027): moving SAS programs to Python and R
 - 🌐 **Freelance**: Spring Boot APIs for 9 small businesses in France, over half saw sales rise about 30%
-- ⚽ Soccer player and former Canada Soccer referee · 🗣️ English and French
+- ⚽ Former semi-pro soccer player in France and former Canada Soccer referee · 🗣️ English and French
 - 🎯 **Looking for a Summer 2027 software internship**
 
 ## 🔗 Connect
