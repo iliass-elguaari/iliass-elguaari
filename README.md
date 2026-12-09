@@ -15,13 +15,15 @@
 
 ## 👋 About me
 
-- 🎓 **Software Engineering (Co-op)** at the **University of Ottawa**, 2025 – 2029
-- 🏠 **Full-stack developer at [Next Room](https://nextroom.ca)**: Spring Boot + PostgreSQL APIs, AI features and a React / Next.js front end for a student housing app with 1,200+ sign-ups before launch
-- 🚀 **GN&C software at [uORover](https://uorover.org)**, the uOttawa Mars Rover team: ROS 2, Python and a live mission-control dashboard
-- 📊 Incoming **Software Engineer at Statistics Canada** (Jan 2027): moving SAS programs to Python and R
-- 🌐 **Freelance**: Spring Boot APIs for 9 small businesses in France, over half saw sales rise about 30%
-- ⚽ Former semi-pro soccer player in France and former Canada Soccer referee · 🗣️ English and French
-- 🎯 **Looking for a Summer 2027 software internship**
+<p align="center">
+  <img src="assets/about-datasheet.svg" alt="About me: full-stack developer at Next Room; incoming Software Engineer at Statistics Canada (Jan 2027); GN&amp;C software for uORover; Software Engineering at uOttawa, English and French; former semi-pro soccer player; open to a Summer 2027 software internship" width="100%"/>
+</p>
+
+## ⚽ The match so far
+
+<p align="center">
+  <img src="assets/pitch.svg" alt="My career as a passing move: uOttawa, freelance in France, uORover, Next Room, Statistics Canada, then a shot at the goal, a Summer 2027 internship on your team" width="100%"/>
+</p>
 
 ## 🔗 Connect
 
