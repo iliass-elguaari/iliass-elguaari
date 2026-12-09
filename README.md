@@ -16,13 +16,13 @@
 ## 👋 About me
 
 <p align="center">
-  <img src="assets/about-datasheet.svg" alt="About me: full-stack developer at Next Room; incoming Software Engineer at Statistics Canada (Jan 2027); GN&amp;C software for uORover; Software Engineering at uOttawa, English and French; former semi-pro soccer player; open to a Summer 2027 software internship" width="100%"/>
+  <img src="assets/about-datasheet.svg" alt="At a glance: backend and full-stack development (Java, Spring Boot, PostgreSQL, React); AI features shipped from API to UI on a student housing platform with 1,200+ sign-ups; REST APIs for 9 small businesses, over half grew sales by about 30%; English and French; former semi-pro soccer player and Canada Soccer referee" width="100%"/>
 </p>
 
-## ⚽ The match so far
+## 🧭 Career path
 
 <p align="center">
-  <img src="assets/pitch.svg" alt="My career as a passing move: uOttawa, freelance in France, uORover, Next Room, Statistics Canada, then a shot at the goal, a Summer 2027 internship on your team" width="100%"/>
+  <img src="assets/pitch.svg" alt="Career path: uOttawa (Sep 2025), freelance backend developer in France (Jan 2026), uORover navigation software (Sep 2026), full-stack developer at Next Room (Nov 2026), Software Engineer at Statistics Canada (Jan 2027); open to a Summer 2027 internship" width="100%"/>
 </p>
 
 ## 🔗 Connect
