@@ -15,11 +15,13 @@
 
 ## 👋 About me
 
-Software engineering student at uOttawa. I build backends and full-stack apps, mostly in Java, Spring Boot and React.
+Software engineering student at uOttawa. I build backends and full-stack apps, build and improve AI apps, and work on hardware with Arduino.
 
 - Software Developer at **Next Room**, a student housing startup
 - Incoming Software Engineer at **Statistics Canada** (Jan 2027)
 - Navigation software for **uORover**, uOttawa's Mars rover team
+- I build AI apps and make them better, like **TripPilot AI**, an agent-based trip planner
+- Hardware projects on an **Arduino UNO**, with code and wiring for each build
 - Open to a **Summer 2027** software internship
 
 ## 🧭 Career path
@@ -105,6 +107,7 @@ Software engineering student at uOttawa. I build backends and full-stack apps, m
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio"/>
+  <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/UML-7952B3?style=for-the-badge&logo=uml&logoColor=white" alt="UML"/>
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
@@ -114,6 +117,7 @@ Software engineering student at uOttawa. I build backends and full-stack apps, m
 
 <p>
   <img src="https://img.shields.io/badge/Arduino_UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino UNO"/>
+  <img src="https://img.shields.io/badge/Breadboard-2E7D32?style=for-the-badge" alt="Breadboard"/>
   <img src="https://img.shields.io/badge/FPGA_(Quartus)-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="FPGA (Quartus)"/>
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
 </p>
