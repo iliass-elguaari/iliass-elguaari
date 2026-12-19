@@ -144,6 +144,7 @@ Everything I build with, in orbit around one core: languages on the inner ring, 
 | **[ScoutIQ](https://github.com/iliass-elguaari/ScoutIQ)** | Java | Ranks players for 12 positions and builds 4-3-3, 4-4-2 and 4-2-3-1 lineups, with CSV rosters and automated tests | [Demo](https://youtu.be/YIibp0YaeXw) |
 | **[TripPilot AI](https://github.com/iliass-elguaari/TripPilot-AI)** | Python · Streamlit · OpenAI | Two-agent travel planner: a SerpAPI research agent feeds a GPT-4o planner that writes a day-by-day itinerary | [Demo](https://youtu.be/IcvbpsOCr38) · [Live](https://trippilot-ai-meepsrhytfe9nnb2q2rabr.streamlit.app/) |
 | **[Spring Boot Listings API](https://github.com/iliass-elguaari/spring-boot-listings-api)** | Java · Spring Boot · PostgreSQL · JS | REST API for student housing listings with a web front end to browse, filter, add and delete, plus MockMvc tests | [Live demo](https://iliass-elguaari.github.io/spring-boot-listings-api/) |
+| **[uORover Projects](https://github.com/iliass-elguaari/uoRover-Projects)** | ESP32 · Arduino C++ · Python | Robotic arm prototypes for uOttawa's Mars rover: a PID motor simulator and an ESP32 joystick jog controller with soft limits | [Code](https://github.com/iliass-elguaari/uoRover-Projects) |
 
 ## 📊 Stats
 
