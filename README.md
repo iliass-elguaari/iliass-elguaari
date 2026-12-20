@@ -57,6 +57,19 @@ Software engineering student at uOttawa. I build backends and full-stack apps, b
   <img src="https://img.shields.io/badge/XML-0060AC?style=for-the-badge&logo=xml&logoColor=white" alt="XML"/>
 </p>
 
+**Web, Mobile & Cloud**
+
+<p>
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge" alt="WebSockets"/>
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
+  <img src="https://img.shields.io/badge/ThingSpeak-2E6DB4?style=for-the-badge" alt="ThingSpeak"/>
+  <img src="https://img.shields.io/badge/Brightspace-1A3A5F?style=for-the-badge" alt="Brightspace"/>
+  <img src="https://img.shields.io/badge/H5P-2D7DD2?style=for-the-badge" alt="H5P"/>
+  <img src="https://img.shields.io/badge/WCAG-2B5797?style=for-the-badge" alt="WCAG"/>
+</p>
+
 **Frameworks & Libraries**
 
 <p>
@@ -72,6 +85,12 @@ Software engineering student at uOttawa. I build backends and full-stack apps, b
   <img src="https://img.shields.io/badge/Raylib-FFFFFF?style=for-the-badge&logo=raylib&logoColor=black" alt="Raylib"/>
   <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit"/>
   <img src="https://img.shields.io/badge/MockMvc-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="MockMvc"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/unittest-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="unittest"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge" alt="MediaPipe"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
 </p>
 
 **Data & APIs**
@@ -83,6 +102,7 @@ Software engineering student at uOttawa. I build backends and full-stack apps, b
   <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST APIs"/>
   <img src="https://img.shields.io/badge/SerpAPI-2C8A4E?style=for-the-badge" alt="SerpAPI"/>
   <img src="https://img.shields.io/badge/CSV-217346?style=for-the-badge" alt="CSV"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 </p>
 
 **AI & LLMs**
@@ -122,6 +142,8 @@ Software engineering student at uOttawa. I build backends and full-stack apps, b
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
   <img src="https://img.shields.io/badge/UML-7952B3?style=for-the-badge&logo=uml&logoColor=white" alt="UML"/>
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
+  <img src="https://img.shields.io/badge/Wokwi-3B7A3B?style=for-the-badge" alt="Wokwi"/>
+  <img src="https://img.shields.io/badge/Multisim-4CAF84?style=for-the-badge" alt="Multisim"/>
 </p>
 
 **Hardware & Platforms**
@@ -131,6 +153,25 @@ Software engineering student at uOttawa. I build backends and full-stack apps, b
   <img src="https://img.shields.io/badge/Breadboard-2E7D32?style=for-the-badge" alt="Breadboard"/>
   <img src="https://img.shields.io/badge/FPGA_(Quartus)-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="FPGA (Quartus)"/>
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad"/>
+  <img src="https://img.shields.io/badge/FreeCAD-729FCF?style=for-the-badge&logo=freecad&logoColor=white" alt="FreeCAD"/>
+  <img src="https://img.shields.io/badge/Soldering-B8860B?style=for-the-badge" alt="Soldering"/>
+  <img src="https://img.shields.io/badge/3D_Printing-F37A26?style=for-the-badge" alt="3D Printing"/>
+</p>
+
+**Embedded Systems**
+
+<p>
+  <img src="https://img.shields.io/badge/GPIO-8A2BE2?style=for-the-badge" alt="GPIO"/>
+  <img src="https://img.shields.io/badge/I2C-8A2BE2?style=for-the-badge" alt="I2C"/>
+  <img src="https://img.shields.io/badge/PID_Control-8A2BE2?style=for-the-badge" alt="PID Control"/>
+  <img src="https://img.shields.io/badge/moteus-8A2BE2?style=for-the-badge" alt="moteus"/>
+  <img src="https://img.shields.io/badge/TView-8A2BE2?style=for-the-badge" alt="TView"/>
+  <img src="https://img.shields.io/badge/Sensor_Integration-8A2BE2?style=for-the-badge" alt="Sensor Integration"/>
+  <img src="https://img.shields.io/badge/Wi--Fi_Communication-8A2BE2?style=for-the-badge" alt="Wi-Fi Communication"/>
+  <img src="https://img.shields.io/badge/Oscilloscope-555555?style=for-the-badge" alt="Oscilloscope"/>
+  <img src="https://img.shields.io/badge/Multimeter-555555?style=for-the-badge" alt="Multimeter"/>
 </p>
 
 **Currently learning**
