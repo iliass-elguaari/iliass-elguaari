@@ -89,9 +89,20 @@ Software engineering student at uOttawa. I build backends and full-stack apps, b
 
 <p>
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openaigym&logoColor=white" alt="OpenAI API"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge" alt="Qwen"/>
+  <img src="https://img.shields.io/badge/Microsoft_Copilot-2F78D4?style=for-the-badge" alt="Microsoft Copilot"/>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge" alt="OpenAI Codex"/>
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/>
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot"/>
+  <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Antigravity"/>
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP"/>
   <img src="https://img.shields.io/badge/GPT--4o-412991?style=for-the-badge" alt="GPT-4o"/>
   <img src="https://img.shields.io/badge/Agno-FF6B35?style=for-the-badge" alt="Agno"/>
   <img src="https://img.shields.io/badge/LLM_Agents-7952B3?style=for-the-badge" alt="LLM Agents"/>
+  <img src="https://img.shields.io/badge/Structured_Outputs-7952B3?style=for-the-badge" alt="Structured Outputs"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
   <img src="https://img.shields.io/badge/DeepFace-000000?style=for-the-badge" alt="DeepFace"/>
 </p>
