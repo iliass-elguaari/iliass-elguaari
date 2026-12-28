@@ -1,11 +1,11 @@
 {
   "github": {
-    "best_streak": 27,
-    "commits": 222,
-    "contributions": 635,
+    "best_streak": 28,
+    "commits": 219,
+    "contributions": 640,
     "languages": {
       "CSS": 121722,
-      "HTML": 178270,
+      "HTML": 178871,
       "Java": 76931,
       "JavaScript": 104902,
       "Python": 46726
@@ -13,7 +13,7 @@
     "prs": 32,
     "repos": 3,
     "stars": 0,
-    "streak": 27
+    "streak": 28
   },
   "leetcode": {
     "easy": 2,
@@ -22,5 +22,5 @@
     "ranking": null,
     "solved": 2
   },
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
