@@ -22,5 +22,12 @@
     "ranking": null,
     "solved": 2
   },
+  "neetcode": {
+    "easy": 1,
+    "hard": 0,
+    "medium": 0,
+    "solved": 1,
+    "topics": 1
+  },
   "updated": "2026-12-28"
 }

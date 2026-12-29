@@ -30,6 +30,7 @@ jobs:
         run: python3 scripts/scoreboard.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NEETCODE_TOKEN: ${{ secrets.NEETCODE_TOKEN }}   # read-only, only needed while the solutions repo is private
 
       - name: Commit if anything changed
         run: |
