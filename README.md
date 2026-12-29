@@ -187,10 +187,10 @@ Everything I build with, in orbit around one core: languages on the inner ring, 
 
 ## 📊 Stats
 
-GitHub and LeetCode numbers on one board, redrawn every day by a GitHub Action.
+GitHub, LeetCode and NeetCode numbers on one board, redrawn every day by a GitHub Action.
 
 <p align="center">
-  <img src="assets/scoreboard.svg" alt="My GitHub and LeetCode stats" width="100%"/>
+  <img src="assets/scoreboard.svg" alt="My GitHub, LeetCode and NeetCode stats" width="100%"/>
 </p>
 
 <p align="center">

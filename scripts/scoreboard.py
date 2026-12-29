@@ -1,17 +1,22 @@
-"""Draws assets/scoreboard.svg: a red LED stadium scoreboard of real GitHub and
-LeetCode numbers. Runs daily in .github/workflows/scoreboard.yml.
+"""Draws assets/scoreboard.svg: a red LED stadium scoreboard of real GitHub,
+LeetCode and NeetCode numbers. Runs daily in .github/workflows/scoreboard.yml.
 
 Usage: python3 scripts/scoreboard.py            # fetch live numbers, then draw
        python3 scripts/scoreboard.py --offline  # draw from assets/stats.json only
 
-Needs GITHUB_TOKEN in the environment for the GitHub numbers. If a source
+Needs GITHUB_TOKEN in the environment for the GitHub numbers. NeetCode has no
+public API, so its numbers are counted from the solution files in NC_REPO; while
+that repo is private, NEETCODE_TOKEN must be a token that can read it. If a source
 can't be reached, the last saved numbers in assets/stats.json are kept, and a
 number that was never fetched shows as "--" (nothing is ever made up).
 """
 import datetime as dt
+import io
 import json
 import os
+import re
 import sys
+import tarfile
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -19,6 +24,7 @@ from gen import AMBER as RED, CHALK, led_text, text_cols  # noqa: E402
 
 GH_USER = os.environ.get("GH_USER", "iliass-elguaari")
 LC_USER = os.environ.get("LC_USER", "Iliassel")
+NC_REPO = os.environ.get("NC_REPO", "iliass-elguaari/LeetCode-NeetCode")
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 CACHE = os.path.join(ROOT, "assets", "stats.json")
 OUT = os.path.join(ROOT, "assets", "scoreboard.svg")
@@ -130,6 +136,40 @@ def fetch_leetcode():
             "ranking": mu["profile"]["ranking"] if (mu["profile"]["ranking"] or 0) < 5_000_000 else None}
 
 
+# ------------------------------------------------------------------ NeetCode
+def count_neetcode(files):
+    """files: iterable of (path, text). A solution is a .py or .java file in a topic
+    folder whose header links to neetcode.io and names the level, like
+    "Contains Duplicate (Easy)". The same problem in two files counts once."""
+    solved = {}
+    topics = set()
+    for path, text in files:
+        if "/" not in path or not path.endswith((".py", ".java")):
+            continue
+        link = re.search(r"neetcode\.io/problems/([\w-]+)", text)
+        if not link:
+            continue
+        level = re.search(r"\((easy|medium|hard)\)", text[:link.start()], re.I)
+        solved[link.group(1)] = level.group(1).lower() if level else None
+        topics.add(path.split("/")[0])
+    levels = list(solved.values())
+    return {"solved": len(solved), "easy": levels.count("easy"), "medium": levels.count("medium"),
+            "hard": levels.count("hard"), "topics": len(topics)}
+
+
+def fetch_neetcode():
+    token = os.environ.get("NEETCODE_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    headers = {"User-Agent": UA}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(f"https://api.github.com/repos/{NC_REPO}/tarball", headers=headers)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        tar = tarfile.open(fileobj=io.BytesIO(r.read()), mode="r:gz")
+    # paths in the archive start with an "owner-repo-sha/" folder
+    return count_neetcode((m.name.split("/", 1)[1], tar.extractfile(m).read().decode("utf-8", "replace"))
+                          for m in tar.getmembers() if m.isfile())
+
+
 # ------------------------------------------------------------------ drawing
 def fmt(n):
     if n is None:
@@ -150,8 +190,8 @@ def label(text, x, y, size=12, fill="#AEB8B2", anchor="start", weight=600):
 
 
 def draw(stats, updated):
-    W, H = 1200, 500
-    gh, lc = stats.get("github", {}), stats.get("leetcode", {})
+    W, H = 1200, 648
+    gh, lc, nc = stats.get("github", {}), stats.get("leetcode", {}), stats.get("neetcode", {})
     defs, body, nums = [], [], []
 
     def tile(x, y, w, value, lab, i):
@@ -179,7 +219,12 @@ def draw(stats, updated):
     for i, (k, lab) in enumerate(ltiles):
         tile(60 + i * (w + 12), 264, w, lc.get(k), lab, i + 6)
 
-    body.append(label("LANGUAGES · SHARE OF CODE IN MY REPOS", 60, 399, 13, CHALK, weight=700))
+    body.append(label("NEETCODE · SOLUTIONS IN MY REPO", 60, 399, 13, CHALK, weight=700))
+    ntiles = [("solved", "SOLVED"), ("easy", "EASY"), ("medium", "MEDIUM"), ("hard", "HARD"), ("topics", "TOPICS")]
+    for i, (k, lab) in enumerate(ntiles):
+        tile(60 + i * (w + 12), 412, w, nc.get(k), lab, i + 11)
+
+    body.append(label("LANGUAGES · SHARE OF CODE IN MY REPOS", 60, 547, 13, CHALK, weight=700))
     langs = sorted((gh.get("languages") or {}).items(), key=lambda kv: -kv[1])
     total = sum(v for _, v in langs) or 1
     top = langs[:5]
@@ -187,20 +232,20 @@ def draw(stats, updated):
     if langs and round(100 * other / total) > 0:
         top.append(("OTHER", other))
     x = 60
-    defs.append('<clipPath id="bar"><rect x="60" y="410" width="1080" height="22" rx="11"/></clipPath>')
+    defs.append('<clipPath id="bar"><rect x="60" y="558" width="1080" height="22" rx="11"/></clipPath>')
     segs = []
     if not langs:
-        segs.append('<rect x="60" y="410" width="1080" height="22" fill="#1E2633"/>')
+        segs.append('<rect x="60" y="558" width="1080" height="22" fill="#1E2633"/>')
     for i, (name, v) in enumerate(top):
         sw = 1080 * v / total
-        segs.append(f'<rect class="seg" x="{x:.1f}" y="410" width="{sw + 0.5:.1f}" height="22" fill="{SEG_COLORS[i % len(SEG_COLORS)]}"/>')
+        segs.append(f'<rect class="seg" x="{x:.1f}" y="558" width="{sw + 0.5:.1f}" height="22" fill="{SEG_COLORS[i % len(SEG_COLORS)]}"/>')
         x += sw
     body.append(f'<g clip-path="url(#bar)">{"".join(segs)}</g>')
     lx = 60
     for i, (name, v) in enumerate(top):
         lab = f"{name.upper()} {round(100 * v / total)}%"
-        body.append(f'<circle cx="{lx + 5}" cy="{460 + 8}" r="5" fill="{SEG_COLORS[i % len(SEG_COLORS)]}"/>')
-        body.append(label(lab, lx + 16, 473))
+        body.append(f'<circle cx="{lx + 5}" cy="{608 + 8}" r="5" fill="{SEG_COLORS[i % len(SEG_COLORS)]}"/>')
+        body.append(label(lab, lx + 16, 621))
         lx += 16 + len(lab) * 9.6 + 30
 
     style = ('<style>.n{animation:on 1.4s ease-out}'
@@ -213,7 +258,7 @@ def draw(stats, updated):
                 '<stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>')
     defs.append('<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".18"/></pattern>')
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-           f'aria-label="Season stats scoreboard: GitHub contributions, streak, commits, pull requests, stars, LeetCode problems solved and top languages" '
+           f'aria-label="Season stats scoreboard: GitHub contributions, streak, commits, pull requests, stars, LeetCode and NeetCode problems solved and top languages" '
            f'font-family="\'Segoe UI\',Helvetica,Arial,sans-serif">'
            f'<defs>{"".join(defs)}</defs>{style}{"".join(body)}'
            f'<g filter="url(#sg)">{"".join(nums)}</g>'
@@ -230,7 +275,7 @@ def main():
     except (OSError, ValueError):
         stats = {}
     if "--offline" not in sys.argv:
-        for key, fn in (("github", fetch_github), ("leetcode", fetch_leetcode)):
+        for key, fn in (("github", fetch_github), ("leetcode", fetch_leetcode), ("neetcode", fetch_neetcode)):
             try:
                 stats[key] = fn()
                 print(f"{key}: ok")
